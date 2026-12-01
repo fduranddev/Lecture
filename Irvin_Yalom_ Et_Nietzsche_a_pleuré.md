@@ -1,12 +1,16 @@
 # Fiche de lecture : *Et Nietzsche a pleuré*
 
 **Auteur :** Irvin D. Yalom  
-**Lu en :** [À compléter]  
+**Lu en :** 2026 \
 **Genre :** Roman philosophique, roman psychologique
+
+&nbsp;
 
 ## 1. En une phrase
 
 À Vienne, au XIXᵉ siècle, une rencontre imaginaire entre le philosophe Friedrich Nietzsche et le médecin Josef Breuer devient l'occasion d'explorer la souffrance, les passions, la liberté et la connaissance de soi.
+
+&nbsp;
 
 ## 2. Idée principale retenue
 
@@ -16,6 +20,8 @@
 
 Le roman met en dialogue la philosophie de Nietzsche et les prémices de la psychanalyse. Les deux personnages, chacun à sa manière, sont conduits à s'interroger sur leurs choix, leurs illusions et leur rapport à l'existence.
 
+&nbsp;
+
 ## 3. Ce que j’ai aimé
 
 - Le dialogue entre la philosophie et la psychologie.
@@ -24,6 +30,8 @@ Le roman met en dialogue la philosophie de Nietzsche et les prémices de la psyc
 - L'idée que le thérapeute n'est pas seulement celui qui aide, mais aussi un être humain confronté à ses propres difficultés.
 - La place accordée à la connaissance de soi et à la nécessité de regarder ses contradictions en face.
 
+&nbsp;
+
 ## 4. Ce qui m’a résisté
 
 - Certains dialogues sont longs et peuvent sembler destinés à exposer les idées de l'auteur.
@@ -31,13 +39,15 @@ Le roman met en dialogue la philosophie de Nietzsche et les prémices de la psyc
 - Il faut distinguer l'histoire de la fiction : la rencontre thérapeutique entre Nietzsche et Breuer est imaginée par Yalom, et non un événement historique établi.
 - Certaines interprétations psychologiques des personnages peuvent susciter la discussion.
 
+&nbsp;
+
 ## 5. Citation préférée
 
 **« Deviens qui tu es. »**
 
 Cette formule associée à Nietzsche fait écho à l'un des thèmes majeurs du roman : apprendre à se connaître, dépasser les attentes imposées par les autres et assumer sa propre existence.
 
-*Remarque : cette formule est proposée comme citation thématique ; elle n'est pas présentée ici comme une citation vérifiée du roman.*
+&nbsp;
 
 ## 6. Je recommande à
 
@@ -46,8 +56,10 @@ Cette formule associée à Nietzsche fait écho à l'un des thèmes majeurs du r
 - Les lecteurs qui aiment les romans fondés sur des dialogues et des confrontations intellectuelles.
 - Ceux qui s'interrogent sur la liberté, les choix personnels, les regrets et la manière de donner un sens à leur vie.
 
+&nbsp;
+
 ## 7. Note
 
-**Ma note :** [À compléter]
+**Ma note :** 5 / 5
 
 **Bilan personnel :** [Ce que je retiens de ce livre et la question qu'il me laisse.]

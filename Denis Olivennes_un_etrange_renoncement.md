@@ -1,4 +1,4 @@
-# Fiche de lecture : ***Un étrange renoncement***
+# Un étrange renoncement
 
 **Auteur :** Denis Olivennes\
 **Éditeur :** Albin Michel\
@@ -6,7 +6,7 @@
 **Genre :** Essai politique et économique\
 **Date de lecture :** novembre 2026
 
-------------------------------------------------------------------------
+&nbsp;
 
 ## **1. Présentation générale**
 
@@ -20,12 +20,16 @@ financer la solidarité, améliorer les conditions de vie et préserver la
 cohésion sociale. Il plaide pour un progrès économique associé à des
 valeurs humanistes.
 
+&nbsp;
+
 ## **2. Idée principale**
 
 > Une société ne peut durablement préserver son modèle social si elle
 > renonce à créer les richesses qui contribuent à le financer. Il faut
 > également réfléchir à la répartition de ces richesses et à leur
 > utilité sociale.
+
+&nbsp;
 
 ## **3. Les grandes idées à retenir**
 
@@ -54,57 +58,62 @@ politiques publiques participent à leur redistribution.
 L'essai défend une conception républicaine de la réussite, de l'effort
 et de l'intégration autour de valeurs communes.
 
+&nbsp;
+
 ## **4. Regard critique**
 
 Pour examiner les arguments de l'auteur, quelques questions peuvent
 guider la réflexion :
 
--   Toute croissance économique améliore-t-elle les conditions de vie ?
--   Comment prendre en compte la précarité et les conditions de travail
-    ?
--   Comment limiter les inégalités et les effets négatifs du marché ?
--   Comment concilier innovation, environnement et précaution ?
--   Les chances de réussite sont-elles réellement égales pour tous ?
+- Toute croissance économique améliore-t-elle les conditions de vie ?
+- Comment prendre en compte la précarité et les conditions de travail ?
+- Comment limiter les inégalités et les effets négatifs du marché ?
+- Comment concilier innovation, environnement et précaution ?
+- Les chances de réussite sont-elles réellement égales pour tous ?
 
 Ces questions permettent de distinguer les constats, les interprétations
 et les convictions politiques de l'auteur.
 
+&nbsp;
+
 ## **5. Liens avec d'autres penseurs**
 
--   **Karl Marx :** travail, capital, richesse et inégalités.
--   **Joseph Schumpeter :** innovation et « destruction créatrice ».
--   **André Gorz :** critique de la croissance, écologie politique et
+- **Karl Marx :** travail, capital, richesse et inégalités.
+- **Joseph Schumpeter :** innovation et « destruction créatrice ».
+- **André Gorz :** critique de la croissance, écologie politique et
     place du travail.
 
 Ces rapprochements permettent de situer l'essai dans un débat plus large
 sur la prospérité, la justice sociale et les limites du progrès
 économique.
 
+&nbsp;
+
 ## **6. Ma fiche personnelle**
 
 ### Idée principale que je retiens
 
--   La croissance économique est vitale pour le pays.
--   Les différentes mesures politiques ont plombé l'économie du pays:
+- La croissance économique est vitale pour le pays.
+- Les différentes mesures politiques ont plombé l'économie du pays:
     nous sommes dans une social-technocratie.
 
 ### Ce que j'ai apprécié
 
--   La clarté de l'exposé, organisé en petits chapitres.
+- La clarté de l'exposé, organisé en petits chapitres.
 
 ### Ce qui m'a fait réfléchir ou que je conteste
 
--   On ne peut pas contester que la croissance économique est importante
+- On ne peut pas contester que la croissance économique est importante
     pour le pays.
--   Mais l'avènement du néolibéralisme dans les années quatre-vingt et
+- Mais l'avènement du néolibéralisme dans les années quatre-vingt et
     toutes les mesures prises par la suite ont notablement affecté
     l'économie : libre-échange, entrée de la Chine dans l'OMC en 2001,
     délocalisation de la production, passage aux 35 heures, regroupement
     familial.
--   Je suis dubitatif quant à la répartition des richesses : les riches
+- Je suis dubitatif quant à la répartition des richesses : les riches
     s'enrichissent toujours plus et une partie de la population
     s'appauvrit.
--   Voir le rapport de l'Institut Thomas More.
+- Voir le rapport de l'Institut Thomas More.
 
 ### Citation préférée et numéro de page
 
@@ -114,14 +123,16 @@ sur la prospérité, la justice sociale et les limites du progrès
 
 ### À qui recommanderais-je ce livre ?
 
--   À toute personne qui souhaite comprendre les problèmes actuels de
+- À toute personne qui souhaite comprendre les problèmes actuels de
     notre pays.
--   Il faut le lire conjointement avec le rapport de l'Institut Thomas
+- Il faut le lire conjointement avec le rapport de l'Institut Thomas
     More : ***Les 50 mesures qui ont coulé la France***.
 
 ### Ma note personnelle
 
 **Note :** 5/ 5
+
+&nbsp;
 
 ## 7. Conclusion
 
