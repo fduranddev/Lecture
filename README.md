@@ -9,7 +9,7 @@
 |*Félicien Faury*     | [Des électeurs ordinaires](https://htmlpreview.github.io/?https://github.com/fduranddev/Lecture/blob/main/Felicien_Faury_Des_electeurs_ordianires.html)|
 |*Denis Olivennes*    | [Un étrange renoncement](https://htmlpreview.github.io/?https://github.com/fduranddev/Lecture/blob/main/fiche_lecture_un_etrange_renoncement.html)|
 |*Gustave Flaubert*   | [Madame Bovary](https://htmlpreview.github.io/?https://github.com/fduranddev/Lecture/blob/main/Flaubert_Gustave_Madame_Bovary.html)|
-|*Barbara Stiegler*   | [Il faut s'adapter](https://htmlpreview.github.io/?https://github.com/fduranddev/Lecture/blob/main/Stiegler_Barbara_Il_faut_s_adapter.html)|
+|*Barbara Stiegler*   | [Il faut s'adapter](https://htmlpreview.github.io/?https://github.com/fduranddev/Lecture/blob/main/Stiegler_Barbara_Il_faut_s_Adapter.html)|
 |*Kosmos Littéraire*  | [Livres classiques](https://htmlpreview.github.io/?https://github.com/fduranddev/Lecture/blob/main/Livres_classiques.html)|
 |*Zygmunt Bauman*     | [Vivre dans la modernité liquide](https://github.com/fduranddev/Lecture/raw/main/Vivre_dans_la_modernite_liquide._Zygmunt_Bauman.pdf)|
 |*Institut Thomas More* | [Les 50 décisions qui ont coulé la France](https://github.com/fduranddev/Lecture/raw/main/Rapport_Thomas_More_50_mesures.pdf)|
