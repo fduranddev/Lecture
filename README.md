@@ -8,7 +8,7 @@
 |*Elisabeth Levy*     | [Les Rien pensants](https://htmlpreview.github.io/?https://github.com/fduranddev/Lecture/blob/main/Elisabeth_Levy_Les_Rien-pensants.html)|
 |*Félicien Faury*     | [Des électeurs ordinaires](https://htmlpreview.github.io/?https://github.com/fduranddev/Lecture/blob/main/Felicien_Faury_Des_electeurs_ordianires.html)|
 |*Denis Olivennes*    | [Un étrange renoncement](https://htmlpreview.github.io/?https://github.com/fduranddev/Lecture/blob/main/fiche_lecture_un_etrange_renoncement.html)|
-|*Gustave Flaubert*   | [Madame Bovary](https://htmlpreview.github.io/?https://github.com/fduranddev/Lecture/blob/main/Flaubert_Gustave_Madame_Bovary.html)|
+|*Gustave Flaubert*   | [Madame Bovary](https://htmlpreview.github.io/?https://github.com/fduranddev/Lecture/blob/main/Stiegler_Barbara_Il_Faut_s_Adapter.html)|
 |*Barbara Stiegler*   | [Il faut s'adapter](https://htmlpreview.github.io/?https://github.com/fduranddev/Lecture/blob/main/Stiegler_Barbara_Il_faut_s_Adapter.html)|
 |*Kosmos Littéraire*  | [Livres classiques](https://htmlpreview.github.io/?https://github.com/fduranddev/Lecture/blob/main/Livres_classiques.html)|
 |*Zygmunt Bauman*     | [Vivre dans la modernité liquide](https://github.com/fduranddev/Lecture/raw/main/Vivre_dans_la_modernite_liquide._Zygmunt_Bauman.pdf)|
